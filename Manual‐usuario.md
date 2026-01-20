@@ -1,8 +1,11 @@
 # Manual de Usuario - Gestión de Bar
 
 **Versión:** 1.0.0
+
 **Fecha:**: 20 de enero de 2026
+
 **Desarrollado por:** Alexandre Barbeito Domínguez
+
 **Contacto:** alexwirtzfp@gmail.com
 
 ## Índice
