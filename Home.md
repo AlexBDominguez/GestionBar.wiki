@@ -3,8 +3,8 @@
 Bienvenido a la documentación del proyecto **Gestión de Bar**.
 
 ## Documentación disponible
-- [Manual de Usuario](#manual-usuario)
-- [Guía de Despliegue](#guia-de-dspliegue)
+- [Manual de Usuario](Manual-Usuario)
+- [Guía de Despliegue](Guia-de-despliegue)
 
 Esta wiki recoge toda la información necesaria para el uso y despliegue de la aplicación.
 
