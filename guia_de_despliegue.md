@@ -23,10 +23,6 @@ Para comprobar que el entorno de desarrollo está correctamente configurado, eje
 
     flutter doctor
 
-Este comando mostrará un informe del estado del sistema.  
-Todos los elementos necesarios deben aparecer marcados con un check (✔).  
-En caso de advertencias, se deberán resolver antes de continuar.
-
 ---
 
 ## 3. Obtención del Proyecto
@@ -51,8 +47,6 @@ El proyecto puede obtenerse de dos formas:
 Una vez dentro del directorio del proyecto, ejecutar:
 
     flutter pub get
-
-Este comando descargará todas las dependencias necesarias definidas en el archivo `pubspec.yaml`.
 
 ---
 
@@ -83,7 +77,7 @@ Este archivo puede instalarse manualmente en cualquier dispositivo Android compa
 
 ---
 
-## 7. Despliegue en Android App Bundle (AAB) (opcional)
+## 7. Despliegue en Android App Bundle (AAB)
 
 Para publicar la aplicación en Google Play Store:
 
@@ -95,11 +89,7 @@ Archivo generado en:
 
 ---
 
-## 8. Despliegue en Web (opcional)
-
-### 8.1 Activar soporte web
-
-    flutter config --enable-web
+## 8. Despliegue en Web
 
 ### 8.2 Ejecutar en navegador
 
@@ -109,23 +99,5 @@ Archivo generado en:
 
     flutter build web
 
-Archivos generados en:
-
-    build/web
-
 ---
 
-## 9. Consideraciones Finales
-
-- La aplicación **Gestión de Bar** no requiere conexión a servidores externos.
-- Los datos se gestionan en memoria durante la ejecución.
-- Es compatible con dispositivos Android modernos y navegadores actuales.
-- Para un entorno profesional, se recomienda firmar la aplicación con una clave de producción.
-
----
-
-## 10. Contacto y Soporte
-
-Para cualquier incidencia relacionada con el despliegue de la aplicación:
-
-- Email: alexwirtzfp@gmail.com
