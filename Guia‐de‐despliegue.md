@@ -58,6 +58,7 @@ Para ejecutar la aplicación en modo desarrollo:
 2. Ejecutar el siguiente comando:
 ```
     flutter run
+```
 
 La aplicación se compilará y se ejecutará automáticamente en el dispositivo seleccionado.
 
