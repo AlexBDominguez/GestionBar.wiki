@@ -56,7 +56,7 @@ Para ejecutar la aplicación en modo desarrollo:
 
 1. Conectar un dispositivo Android físico o iniciar un emulador desde Android Studio
 2. Ejecutar el siguiente comando:
-``
+```
     flutter run
 
 La aplicación se compilará y se ejecutará automáticamente en el dispositivo seleccionado.
