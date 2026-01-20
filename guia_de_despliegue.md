@@ -20,7 +20,7 @@ Antes de proceder con el despliegue, es necesario disponer del siguiente softwar
 ## 2. Verificación del Entorno
 
 Para comprobar que el entorno de desarrollo está correctamente configurado, ejecutar en una terminal:
-
+``
     flutter doctor
 
 ---
