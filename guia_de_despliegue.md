@@ -22,7 +22,7 @@ Antes de proceder con el despliegue, es necesario disponer del siguiente softwar
 Para comprobar que el entorno de desarrollo está correctamente configurado, ejecutar el siguiente comando en una terminal:
 
 ```bash
-flutter doctor
+flutter doctor```
 
 
 ## 3. Obtención del Proyecto
