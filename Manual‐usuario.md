@@ -22,7 +22,7 @@
 Bienvenido a la aplicación de **Gestión de Bar**. Esta herramienta ha sido diseñada para agilizar la toma de comandas, permitiendo a los camareros gestionar mesas y productos de forma intuitiva y rápida desde dispositivos móviles.
 
 
-## Gestiónn de Pedidos
+## Gestión de Pedidos
 
 ### Crear un nuevo pedido
 Al iniciar el proceso, el usuario visualizará la pantalla de **Crear Pedido**.
