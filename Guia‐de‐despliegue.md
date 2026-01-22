@@ -31,8 +31,8 @@ El proyecto puede obtenerse de dos formas:
 
 ### 3.1 Clonando el repositorio desde GitHub
 
-    git clone https://github.com/USUARIO/NOMBRE_REPOSITORIO.git
-    cd NOMBRE_REPOSITORIO
+    git clone https://github.com/AlexBDominguez/GestionBar.git
+    cd GestionBar
 
 ### 3.2 Descargando el proyecto manualmente
 
