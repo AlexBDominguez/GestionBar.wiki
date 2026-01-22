@@ -5,6 +5,7 @@
 Creo que es visualmente muy llamativo, con un logo, iconos llamativos e información ordenada en tablas y de forma bien distinguida.
 
 **Documentación**
+
 Muy detallada, englobando todos los aspectos de la aplicación.
 
 **Tooltips, validaciones y snackbars**
@@ -27,6 +28,7 @@ Tiene todos los datos necesarios, con los pasos a seguir muy bien detallados.
 Está correcto, con toda la información necesaria. No es llamativo pero sí legible y útil
 
 **Documentación**
+
 La documentación está bastante detallada, explicando todo paso a paso e informando de qué es cada cosa.
 
 **Tooltips, validaciones y snackbars**
