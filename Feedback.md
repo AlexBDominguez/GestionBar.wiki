@@ -11,7 +11,7 @@ Muy detallada, englobando todos los aspectos de la aplicación.
 
 Hay tanto tooltips como snackbars que informan de las operaciones realizadas. También valida si se han puesto mal datos o faltan.
 
-**Wiki*
+**Wiki**
 
 Está muy bien editada, separando muy bien cada elemento. Además existe un menú de navegación a la derecha que hace muy sencillo el explorarlo.
 
@@ -33,7 +33,7 @@ La documentación está bastante detallada, explicando todo paso a paso e inform
 
 Se valida cuando algo está incorrecto y tiene a la vista snackbars que informan de los movimientos en la aplicación
 
-**Wiki*
+**Wiki**
 
 Está también correcto, dando la información que resulta necesaria y que hace que se entienda mejor la utilidad de la propia aplicación.
 
