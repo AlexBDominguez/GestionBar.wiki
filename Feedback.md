@@ -17,6 +17,7 @@ Hay tanto tooltips como snackbars que informan de las operaciones realizadas. Ta
 Está muy bien editada, separando muy bien cada elemento. Además existe un menú de navegación a la derecha que hace muy sencillo el explorarlo.
 
 **- Guía de despliegue -**
+
 Tiene todos los datos necesarios, con los pasos a seguir muy bien detallados.
 
 
@@ -40,6 +41,7 @@ Se valida cuando algo está incorrecto y tiene a la vista snackbars que informan
 Está también correcto, dando la información que resulta necesaria y que hace que se entienda mejor la utilidad de la propia aplicación.
 
 **- Guía de despliegue -**
+
 Es detallada, con todos los pasos a seguir y los comandos necesarios para los distintos tipos despliegue que hay.
 
 
