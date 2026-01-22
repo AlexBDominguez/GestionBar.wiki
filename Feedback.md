@@ -8,15 +8,15 @@ Creo que es visualmente muy llamativo, con un logo, iconos llamativos e informac
 
 Muy detallada, englobando todos los aspectos de la aplicación.
 
-** - Tooltips, validaciones y snackbars -**
+**- Tooltips, validaciones y snackbars -**
 
 Hay tanto tooltips como snackbars que informan de las operaciones realizadas. También valida si se han puesto mal datos o faltan.
 
-** - Wiki -**
+**- Wiki -**
 
 Está muy bien editada, separando muy bien cada elemento. Además existe un menú de navegación a la derecha que hace muy sencillo el explorarlo.
 
-** - Guía de despliegue -**
+**- Guía de despliegue -**
 Tiene todos los datos necesarios, con los pasos a seguir muy bien detallados.
 
 
